@@ -17,12 +17,12 @@
 }:
 stdenv.mkDerivation {
   pname = "whisper-server";
-  version = "0-unstable-aba02de";
+  version = "1.9.6";
   src = fetchFromGitHub {
     owner = "ggml-org";
     repo = "whisper.cpp";
-    rev = "aba02defd6bb6ff5de63721c21e3456645c153e2";
-    hash = "sha256-8sDWTzUCkASwZLHVJH5zn55awYKSkJEsTN3ID7z/ZdY=";
+    rev = "96ec4d9823e9d0211944172da35f9f29134af990";
+    hash = "sha256-FAlGoCPE/Y9nB16GSNAYjAN6ddvgQMk6siiUFRzAx2I=";
   };
   nativeBuildInputs = [
     cmake
