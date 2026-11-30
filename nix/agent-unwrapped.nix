@@ -19,7 +19,7 @@ buildNpmPackage {
     ];
   };
   nodejs = nodejs_26;
-  npmDepsHash = "sha256-cPR5BR9/qjejjxDw/nflKACBiG6wS0KarwU8rfUzeag=";
+  npmDepsHash = "sha256-uiWSZHJavaWE3S+wfpiIicGDBs3kp/ZLWvuSq5tNkJw=";
   dontNpmBuild = true;
   installPhase = ''
     runHook preInstall
