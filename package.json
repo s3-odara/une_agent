@@ -6,19 +6,19 @@
 		"node": ">=22.19.0"
 	},
 	"dependencies": {
-		"@earendil-works/chord": "1.7.0",
-		"@earendil-works/pi-ai": "1.7.0",
-		"@earendil-works/pi-codemode": "1.7.0",
-		"@earendil-works/pi-durable": "1.7.0",
-		"@earendil-works/pi-mcp": "1.7.0",
-		"@earendil-works/pi-schema": "1.7.0",
+		"@earendil-works/chord": "1.10.0",
+		"@earendil-works/pi-ai": "1.10.0",
+		"@earendil-works/pi-codemode": "1.10.0",
+		"@earendil-works/pi-durable": "1.10.0",
+		"@earendil-works/pi-mcp": "1.10.0",
+		"@earendil-works/pi-schema": "1.10.0",
 		"@mozilla/readability": "0.6.0",
 		"ical.js": "2.2.1",
 		"tsdav": "2.5.2",
 		"turndown": "7.2.5"
 	},
 	"devDependencies": {
-		"@types/node": "26.6.11",
+		"@types/node": "26.6.12",
 		"fast-check": "4.11.0",
 		"typescript": "7.0.2"
 	}
