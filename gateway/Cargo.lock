@@ -2527,8 +2527,8 @@ dependencies = [
 
 [[package]]
 name = "matrix-rtc-call"
-version = "0.5.0"
-source = "git+https://github.com/element-hq/matrix-rust-rtc?tag=v0.5.0#cbfab0b55b7ec40723d331076b1be1014c9bdabe"
+version = "0.6.1"
+source = "git+https://github.com/element-hq/matrix-rust-rtc?tag=v0.6.1#b14ae2b8b63a4135306838bf9c8ee7da0bd642e3"
 dependencies = [
  "async-trait",
  "log",
@@ -2543,8 +2543,8 @@ dependencies = [
 
 [[package]]
 name = "matrix-rtc-call-sdk"
-version = "0.5.0"
-source = "git+https://github.com/element-hq/matrix-rust-rtc?tag=v0.5.0#cbfab0b55b7ec40723d331076b1be1014c9bdabe"
+version = "0.6.1"
+source = "git+https://github.com/element-hq/matrix-rust-rtc?tag=v0.6.1#b14ae2b8b63a4135306838bf9c8ee7da0bd642e3"
 dependencies = [
  "async-trait",
  "futures-util",
@@ -2564,8 +2564,8 @@ dependencies = [
 
 [[package]]
 name = "matrix-rtc-core"
-version = "0.5.0"
-source = "git+https://github.com/element-hq/matrix-rust-rtc?tag=v0.5.0#cbfab0b55b7ec40723d331076b1be1014c9bdabe"
+version = "0.6.1"
+source = "git+https://github.com/element-hq/matrix-rust-rtc?tag=v0.6.1#b14ae2b8b63a4135306838bf9c8ee7da0bd642e3"
 dependencies = [
  "async-trait",
  "base64 0.21.7",
@@ -2585,8 +2585,8 @@ dependencies = [
 
 [[package]]
 name = "matrix-rtc-livekit"
-version = "0.5.0"
-source = "git+https://github.com/element-hq/matrix-rust-rtc?tag=v0.5.0#cbfab0b55b7ec40723d331076b1be1014c9bdabe"
+version = "0.6.1"
+source = "git+https://github.com/element-hq/matrix-rust-rtc?tag=v0.6.1#b14ae2b8b63a4135306838bf9c8ee7da0bd642e3"
 dependencies = [
  "async-trait",
  "futures-util",
@@ -2605,8 +2605,8 @@ dependencies = [
 
 [[package]]
 name = "matrix-rtc-matrix-sdk"
-version = "0.5.0"
-source = "git+https://github.com/element-hq/matrix-rust-rtc?tag=v0.5.0#cbfab0b55b7ec40723d331076b1be1014c9bdabe"
+version = "0.6.1"
+source = "git+https://github.com/element-hq/matrix-rust-rtc?tag=v0.6.1#b14ae2b8b63a4135306838bf9c8ee7da0bd642e3"
 dependencies = [
  "async-trait",
  "log",
@@ -2621,8 +2621,8 @@ dependencies = [
 
 [[package]]
 name = "matrix-rtc-transport"
-version = "0.5.0"
-source = "git+https://github.com/element-hq/matrix-rust-rtc?tag=v0.5.0#cbfab0b55b7ec40723d331076b1be1014c9bdabe"
+version = "0.6.1"
+source = "git+https://github.com/element-hq/matrix-rust-rtc?tag=v0.6.1#b14ae2b8b63a4135306838bf9c8ee7da0bd642e3"
 dependencies = [
  "async-trait",
  "base64 0.22.1",

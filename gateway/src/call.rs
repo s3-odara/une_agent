@@ -725,7 +725,7 @@ fn live_members(client: &Client, room: &Room, allowed: &[OwnedUserId]) -> HashSe
     members
 }
 
-// matrix-rust-rtc v0.5.0 translates outbound MSC4143/MSC4354 identifiers to unstable spellings,
+// matrix-rust-rtc v0.6.1 translates outbound MSC4143/MSC4354 identifiers to unstable spellings,
 // which peers on stable MSC4143 (such as Sable) reject.
 #[derive(Clone)]
 struct StableWireBackend<B> {
@@ -970,6 +970,7 @@ impl JoinedCall {
                 stability: StabilityConfig::default(),
                 own_reconnect_budget: None,
                 sfu_fallback: false,
+                allow_livekit_get_token: false,
             },
         )
         .await;
